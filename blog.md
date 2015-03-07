@@ -1,0 +1,32 @@
+ブログで何か書いています。
+====================
+
+番号が飛んでいたりするけど気にしなくてもいいです。
+
+* [ナンプレ(数独)問題作成プログラム　その１](http://manieth.hatenablog.com/entry/2014/11/04/175952)
+* [ナンプレ(数独)問題作成プログラム　その２](http://manieth.hatenablog.com/entry/2014/11/05/204310)
+* [ナンプレ(数独)問題作成プログラム　その３](http://manieth.hatenablog.com/entry/2014/11/06/212938)
+* [ナンプレ (数独)問題作成プログラム　その４](http://manieth.hatenablog.com/entry/2014/11/08/132853)
+* [ナンプレ（数独）問題作成プログラム　その５](http://manieth.hatenablog.com/entry/2014/11/10/194057)
+* [ナンプレ（数独）問題作成プログラム　バグ２](http://manieth.hatenablog.com/entry/2014/11/11/201839)
+* [ナンプレ（数独）問題作成プログラム　その５](http://manieth.hatenablog.com/entry/2014/11/12/203136)
+* [ナンプレ（数独）問題作成プログラム　その６](http://manieth.hatenablog.com/entry/2014/11/13/214850)
+* [ナンプレ（数独）問題作成プログラム　その７](http://manieth.hatenablog.com/entry/2014/11/14/191300)
+* [ナンプレ（数独）問題作成プログラム　その８](http://manieth.hatenablog.com/entry/2014/11/15/135428)
+* [ナンプレ（数独）問題作成プログラム　その９](http://manieth.hatenablog.com/entry/2014/11/16/144546)
+* [ナンプレ（数独）問題作成プログラム　その10](http://manieth.hatenablog.com/entry/2014/11/18/214558)
+* [ナンプレ（数独）問題作成プログラム　その11](http://manieth.hatenablog.com/entry/2014/11/21/220056)
+* [ナンプレ（数独）問題作成プログラム　その11](http://manieth.hatenablog.com/entry/2014/11/23/201211)
+* [ナンプレ（数独）問題作成プログラム　その12](http://manieth.hatenablog.com/entry/2014/11/25/202706)
+* [ナンプレ（数独）問題作成プログラム　その13](http://manieth.hatenablog.com/entry/2014/11/26/211451)
+* [ナンプレ（数独）問題作成プログラム　その14　疑似乱数](http://manieth.hatenablog.com/entry/2014/11/27/213314)
+* [ナンプレ（数独）問題作成プログラム　その15　digging hole](http://manieth.hatenablog.com/entry/2014/11/29/134809)
+* [ナンプレ（数独）問題作成プログラム　その16　digging hole](http://manieth.hatenablog.com/entry/2014/11/30/153316)
+* [ナンプレ（数独）問題作成プログラム　その17　digging hole](http://manieth.hatenablog.com/entry/2014/12/01/201711)
+* [ナンプレ（数独）問題作成プログラム　その18　convert](http://manieth.hatenablog.com/entry/2014/12/03/212638)
+* [ナンプレ（数独）問題作成プログラム　その19 analysis](http://manieth.hatenablog.com/entry/2014/12/08/202514)
+* [ナンプレ（数独）問題作成プログラム　その21 xywing](http://manieth.hatenablog.com/entry/2015/02/05/163727)
+* [ナンプレ（数独）問題作成プログラム　その22 normalize](http://manieth.hatenablog.com/entry/2015/02/06/152228)
+* [ナンプレ（数独）問題作成プログラム　その23 generate](http://manieth.hatenablog.com/entry/2015/03/03/220239)
+* [ナンプレ（数独）問題作成プログラム ドキュメント](http://manieth.hatenablog.com/entry/2015/03/04/211446)
+* [ナンプレ（数独）問題作成プログラム 生成法解説２](http://manieth.hatenablog.com/entry/2015/03/05/214314)
